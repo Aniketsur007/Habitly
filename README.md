@@ -6,7 +6,7 @@ I built Habitly as a small project while learning HTML, CSS and JavaScript. The 
 
 ## Preview
 
-![Habitly Preview](assets/habitly-preview.png)
+![Habitly Preview](/habitly-preview.png)
 
 ## Live Demo
 
